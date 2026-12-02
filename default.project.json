@@ -1,0 +1,9 @@
+{
+  "name": "OBSIDIAN-Hybrid-HUB-v1.0",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "Obsidian": { "$path": "src/ReplicatedStorage/Obsidian" } },
+    "ServerScriptService": { "ObsidianServer.server.lua": { "$path": "src/ServerScriptService/ObsidianServer.server.lua" } },
+    "StarterPlayer": { "StarterPlayerScripts": { "ObsidianClient.client.lua": { "$path": "src/StarterPlayer/StarterPlayerScripts/ObsidianClient.client.lua" } } }
+  }
+}
